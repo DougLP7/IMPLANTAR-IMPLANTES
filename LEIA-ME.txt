@@ -2,7 +2,7 @@ LP IMPLANTAR — IMPLANTES (COMO COLOCAR NO AR)
 =============================================
 
 Clone da LP de prótese protocolo, com a copy focada em implante dentário.
-No ar em: https://douglp7.github.io/IMPLANTAR-IMPLANTES/
+No ar em: https://implante.implantarimplantes.com.br/ (o link antigo do github.io redireciona sozinho)
 Usa o mesmo WhatsApp, a mesma planilha e o mesmo GTM da LP de protocolo.
 Na planilha, os leads desta LP aparecem com "Implantes ·" no Botão de origem.
 No GTM, o evento lead_whatsapp desta LP leva lead_lp = "LP Implantar Implantes".
